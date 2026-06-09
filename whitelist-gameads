@@ -1,0 +1,24 @@
+# Core Ad Networks (Reward Ads)
+
+# Google Ads
+*.googleads.g.doubleclick.net
+*.admob.com
+*.doubleclick.net
+
+# Unity Ads
+*.unityads.unity3d.com
+
+# AppLovin
+*.applovin.com
+
+# IronSource
+*.ironsrc.com
+*.supersonicads.com
+
+# Vungle
+*.vungle.com
+
+# Optional Networks
+*.pangle.io
+*.mintegral.com
+*.inmobi.com
